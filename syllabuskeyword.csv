@@ -1,0 +1,45 @@
+Keyword,Variations,Subject
+Introduction to Java,intro to java ; java introduction,Java
+Features of Java,java features,Java
+Data types,types of data; datatypes ;datatype ;data type,Java
+jdbc,java database connectivity; JDBC Overview; java; JDBC Drivers; Connection Class; Command Class; ResultSet Class,Java
+servlet,Servlet Overview; Servlet Terminology; Servlet API; HTTP Servlet Class; Servlet Life cycle; Session Tracking,Java
+oop,Classes and Objects; Constructors ; Constructors ; Abstract class; String Class; Using Super  ; inheritance; class ; object ;interface; Abstract class; super,Java
+awt,AWT Hierarchy; AWT Controls; Layouts,Java
+socket programming,Proxy Servers; TCP/IP Sockets; INet Address; URL; Datagrams,Java
+rmi,Architecture of RMI; Example program using RMI,Java
+applet,Applet Introduction; Applet Life Cycle; Sample Applet Program,Java
+exception handling,Try; Catch; Throw; Throws,Java
+thread and multithreading,Thread; Multithreading; Life Cycle of thread ; life cycle of applet ; applet life cycle,Java
+packages and interfaces,Creating Packages; Importing Packages; Defining and Implementing Interfaces,Java
+pl/sql,Declarations section; Cursor Management; Triggers; Procedures, Functions & Packages,RDBMS
+sql basics,Creating, Modifying, ddl; dml ; dcl ; command ; Dropping Tables; Integrity Constraints; SELECT, WHERE, ORDER BY; LIKE; NULL; INSERT; UPDATE; DELETE; ROLLBACK; COMMIT; SAVEPOINT,RDBMS
+advanced sql,DECODE; CASE; Partitioned Tables; Subpartitions; Indexes; Clusters; Sequences; Views; Joins; Subqueries; Union; Intersect; Minus,RDBMS
+normalization,1NF; 2NF; 3NF,RDBMS
+users and privileges,Creating User; Roles; GRANT; REVOKE; Synonym; Role Management,RDBMS
+sql loader,Control File; External Tables; Data Load Tuning,RDBMS
+sql,basics of SQL like SELECT and WHERE clauses; where clauses,RDBMS
+object-relational,Object Views; Collectors; Large Objects; Object-Oriented Features,RDBMS
+test planning,Test Planning; Test Management; Test Process; Software Testing ; Test Reporting,Software Testing
+performance testing,Methodology for Performance Testing; Tools for Performance Testing,Software Testing
+regression testing,Types of Regression Testing; Regression Testing Methodologies,Software Testing
+unit testing,white box testing; black box testing,Software Testing
+software testing basics,Software Testing Principles; SDLC; QA and QC; Waterfall; V-Model; Spiral Model,Software Testing
+integration testing,Types of Integration Testing; Defect Bash,Software Testing
+acceptance testing,System Testing; Acceptance Testing; Functional and Non-Functional Testing,Software Testing
+oo testing,Object Oriented Testing; Differences from Traditional Testing,Software Testing
+test automation,Skills for Automation; What to Automate; Test Tool Design; Tool Selection,Software Testing
+test metrics,Project Metrics; Progress Metrics; Productivity Metrics,Software Testing
+cloud for everyone,Centralized Email; Community and Group Collaboration,Cloud Computing
+cloud security,Secure Execution Environments; Identity Management; Access control; Virtualization security,Cloud Computing
+iaas,infrastructure as a service; Service Models: Infrastructure as a Service (IaaS),Cloud Computing
+cloud architecture,Cloud Storage; Cloud Cube Model; Cloud Services,Cloud Computing
+cloud services,Amazon Ec2; Google App Engine; IBM Clouds; Cloud Computing; Web-Based Application,Cloud Computing
+cloud collaboration,"Calendar and Contact Management; Project & Event Collaboration; Cloud Office Tools (Docs, Sheets, etc.)",Cloud Computing
+cloud development,SaaS; PaaS; Web Service Tools; On-Demand Computing,Cloud Computing
+
+
+
+
+
+
